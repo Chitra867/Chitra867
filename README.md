@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Chitra Bahadur Thapa Chhetri</h1>
-<h3 align="center">A passionate frontend developer from Nepal.</h3>
+<h3 align="center">A passionate Full-Stack developer from Nepal.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=chitra867&label=Profile%20views&color=0e75b6&style=flat" alt="chitra867" /> </p>
 
 - 🔭 I’m currently working on **Learning web development and creating small projects to improve my skills.**
 
-- 🌱 I’m currently learning **HTML,CSS,JAVASCRIPT**
+- 🌱 I’m currently learning **HTML,CSS,.Net Framework,JAVASCRIPT,MSSQL**
 
 - 👨‍💻 All of my projects are available at [https://github.com/Chitra867](https://github.com/Chitra867)
 
